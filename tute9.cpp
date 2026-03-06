@@ -1,10 +1,10 @@
 #include<iostream>
 using namespace std;
-
 int main(){
     int age;
     cout<<"\ntell me your age :";
     cin>>age;
+    
     // // Selection controle structure: if else-if else ladder
     // if(age <= 17 && age > 0){
     //     cout<<"\nYou are not eligable for voting";
@@ -36,4 +36,5 @@ int main(){
     }
 
     return 0;
+
 }
